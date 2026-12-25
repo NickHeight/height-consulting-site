@@ -742,8 +742,11 @@
             .reveal { opacity: 1; transform: none; }
         }
 
-        /* ═══ PERF: skip painting off-screen sections until close to viewport ═══ */
-        .capabilities, .flow, .process, .atmos, .results, .quote-section, .cta, footer {
+        /* Let the browser track the founder position as web fonts settle on a direct visit. */
+        html:has(#founder:target) { scroll-behavior: auto; }
+
+        /* Keep real section heights above #founder so direct links and footer jumps land accurately. */
+        .cta, footer {
             content-visibility: auto;
             contain-intrinsic-size: auto 900px;
         }
