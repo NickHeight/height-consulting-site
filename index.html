@@ -610,6 +610,40 @@
         }
         .quote-by strong { color: var(--text); font-weight: 500; }
 
+        /* ═══ FOUNDER ═══ */
+        .founder {
+            background: var(--text); color: var(--bg);
+            padding-block: clamp(72px, 8vw, 120px);
+        }
+        .founder-inner {
+            display: grid; grid-template-columns: 36% 1fr; align-items: center;
+            gap: clamp(48px, 8vw, 112px); max-width: 1060px; margin-inline: auto;
+        }
+        .founder img { width: 100%; }
+        .founder .eyebrow { color: var(--gold-bright); margin-bottom: 20px; }
+        .founder h2 { font-size: clamp(52px, 6vw, 84px); margin-bottom: 24px; }
+        .founder p {
+            font-size: clamp(17px, 1.35vw, 20px); line-height: 1.6;
+            color: #dce0ef; max-width: 46ch; text-wrap: pretty;
+        }
+        .founder p + p { margin-top: 16px; }
+        .founder-link {
+            display: inline-flex; align-items: center; gap: 12px; min-height: 48px;
+            margin-top: 22px; border-bottom: 1px solid var(--gold);
+            font-size: 16px; font-weight: 500; color: var(--bg);
+            transition: color var(--dur-fast);
+        }
+        .founder-link:hover { color: var(--gold-bright); }
+        .founder-link:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 6px; }
+        .founder-link svg { color: var(--gold-bright); flex: none; }
+        @media (pointer: coarse) {
+            .founder p, .founder-link { font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+        }
+        @media (max-width: 720px) {
+            .founder-inner { grid-template-columns: 1fr; gap: 36px; max-width: 440px; }
+            .founder img { width: min(74%, 280px); }
+        }
+
         /* ═══ CTA ═══ */
         .cta {
             position: relative; overflow: hidden;
@@ -1002,6 +1036,26 @@
     </div>
 </section>
 
+<!-- ═══ FOUNDER ═══ -->
+<section class="founder" id="founder" aria-labelledby="founder-title">
+    <div class="founder-inner">
+        <img src="nick-height.webp" srcset="nick-height-small.webp 560w, nick-height.webp 960w"
+             sizes="(max-width: 720px) min(74vw, 280px), (max-width: 1156px) 36vw, 382px"
+             width="960" height="1200" loading="lazy" decoding="async" alt="Nick Height">
+        <div>
+            <div class="eyebrow">Meet the founder</div>
+            <h2 id="founder-title">Nick Height</h2>
+            <p>Nick runs Height Consulting in Northern Virginia. He builds the websites people use and the systems that take over after they click.</p>
+            <p>On his site, you can try Freshfile, an open-source tool that flags an outdated report even when the export job says it succeeded.</p>
+            <a class="founder-link" href="https://nickheight.com/">Explore Nick Height’s work
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 13 13 3M3 3h10v10"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>
+
 <!-- ═══ CTA ═══ -->
 <section class="cta" id="contact">
     <div class="cta-mesh"></div>
@@ -1040,6 +1094,7 @@
                 <li><a href="#process">Process</a></li>
                 <li><a href="#results">Results</a></li>
                 <li><a href="#systems">Live Systems</a></li>
+                <li><a href="#founder">Founder</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
