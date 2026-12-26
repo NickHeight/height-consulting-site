@@ -15,6 +15,23 @@ const videos=all('video')
 videos.forEach(v=>{
  const button=$('button',v.parentElement)
  if(v.closest('.orbit') && phone.matches)v.poster='/studio/phone.webp'
+ if(v.closest('.orbit')){
+   const label=$('.hero .legend b')
+   const stages=['Website enquiry','Lead qualified','Assigned to sales','Client portal · 1 of 3 done','Client portal · 2 of 3 done','Client portal · 3 of 3 done','Follow-up complete']
+   const caption=(time)=>{
+     const stage=[69,95,148,166,184,218].filter(frame=>frame<=time*30).length
+     if(label.textContent!==stages[stage])label.textContent=stages[stage]
+   }
+   if(v.requestVideoFrameCallback){
+     const present=(_,frame)=>{
+       caption(frame.mediaTime)
+       v.requestVideoFrameCallback(present)
+     }
+     v.requestVideoFrameCallback(present)
+   }else{
+     v.addEventListener('timeupdate',()=>caption(v.currentTime))
+   }
+ }
  button.hidden=false
  let stop=false, visible=false, requested=false
  const sync=()=>{
@@ -87,7 +104,6 @@ const mm=gsap.matchMedia()
 mm.add('(prefers-reduced-motion:no-preference)',()=>{
  const lenis=window.Lenis&&matchMedia('(hover:hover)').matches?new Lenis({autoRaf:true,anchors:true,lerp:.14}):null
  if(!location.hash){
-  gsap.from('header .logo svg',{rotation:-12,scale:.88,duration:1,ease:'power2.out'})
   gsap.from('.copy > *, .intro h1',{y:18,opacity:.65,duration:1.05,stagger:.065,ease:'power2.out'})
  }
  if(window.ScrollTrigger && $('.story')){
