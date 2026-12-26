@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Height Consulting — AI Automation Systems for B2B</title>
-    <meta name="description" content="We design and ship workflow automations, custom AI agents, and integration stacks that compress weeks of manual ops into minutes — for high-velocity B2B teams.">
+<meta name="description" content="Explore six interactive examples of business automation, from handling a first enquiry to checking what an AI system did."><link rel="canonical" href="https://heightconsultingfirm.com/">
     <meta property="og:title" content="Height Consulting — AI Automation Systems">
     <meta property="og:description" content="Workflow automations, custom AI agents, and integration stacks for high-velocity B2B teams.">
     <meta property="og:type" content="website">
@@ -747,11 +747,23 @@
 
         /* Keep real section heights above #founder so direct links and footer jumps land accurately. */
         .cta, footer {
-            content-visibility: auto;
+            content-visibility: visible;
             contain-intrinsic-size: auto 900px;
         }
     </style>
-</head>
+<style>
+#process .eyebrow,#process h2 em,#process .step-num,#results h2 em,.stack-label{color:#755314}
+footer .footer-bottom{color:#bcbfc9;background:#101b35}
+.hero-video{background:#101b35}.hero-eyebrow,.hero-title em{color:#f0c96d}.hero-eyebrow span:last-child{color:#ede4cf!important}
+#nav .mobile-services{display:none}.examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin:2.4rem 0}
+.examples a,#questions summary{display:block;padding:1rem 0;border-block:1px solid currentColor;font-weight:600;cursor:pointer}
+#questions p{padding:1rem 0}#questions a{text-decoration:underline}#nav a{min-height:44px;display:flex;align-items:center}
+#nav .nav-mark{display:block;line-height:44px}.hero-meta{font-size:.94rem}
+:focus-visible{outline:3px solid #c98926;outline-offset:5px}
+@media(max-width:970px){#nav .nav-links,.nav-burger{display:none}#nav .mobile-services{display:flex;color:inherit;font-weight:600}#nav .nav-cta{display:none}}
+@media(max-width:420px){#nav,#nav.scrolled{padding:10px 14px}#nav .nav-mark{font-size:18px}.mobile-services{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.preloader{display:none!important}.hero-title .line span,.reveal,.hero-sub,.hero-ctas,.hero-eyebrow{opacity:1!important;transform:none!important}video{visibility:hidden}}
+</style><noscript><style>.preloader{display:none}.hero-title .line span,.reveal,.hero-sub,.hero-ctas,.hero-eyebrow,.hero-foot{opacity:1;transform:none}</style></noscript></head>
 <body>
 
 <!-- ═══ PRELOADER ═══ -->
@@ -771,13 +783,13 @@
 <nav id="nav">
     <a href="#" class="nav-mark">Height <em>Consulting</em></a>
     <ul class="nav-links">
-        <li><a href="#capabilities">Capabilities</a></li>
+<li><a href="/services/">Services</a></li>
         <li><a href="#systems">Systems</a></li>
         <li><a href="#process">Process</a></li>
-        <li><a href="#results">Results</a></li>
+<li><a href="#founder">Founder</a></li>
     </ul>
-    <a href="#contact" class="nav-cta"><span>Start a call</span></a>
-    <button class="nav-burger" aria-label="menu"><span></span><span></span><span></span></button>
+<a href="#contact" class="nav-cta"><span>Contact</span></a>
+<a class="mobile-services" href="/services/">Services ↗</a>
 </nav>
 
 <!-- ═══ HERO ═══ -->
@@ -791,23 +803,23 @@
     <canvas id="particle-canvas"></canvas>
     <div class="hero-content">
         <div class="hero-eyebrow">
-            <span>AI Automation Studio</span><span class="pulse"></span><span style="letter-spacing:0.18em;color:var(--text-mute)">Accepting Q2 engagements</span>
+            <span>AI Automation Studio</span><span class="pulse"></span><span style="letter-spacing:0.18em;color:var(--text-mute)">Northern Virginia</span>
         </div>
         <h1 class="hero-title" data-split>
             <span class="line"><span>Automation systems,</span></span>
             <span class="line"><span>engineered for <em>velocity</em>.</span></span>
         </h1>
-        <p class="hero-sub">We design and ship workflow automations, custom AI agents, and integration stacks that compress weeks of manual ops into minutes — for B2B teams that move at the speed of revenue.</p>
+<p class="hero-sub">See how a missed call becomes a follow-up, a document becomes a task, and a client request gets an owner.</p>
         <div class="hero-ctas">
-            <a href="#contact" class="btn btn-primary"><span>Start a discovery call</span><span class="arrow"></span></a>
-            <a href="#systems" class="btn btn-ghost"><span>See the work</span><span class="arrow"></span></a>
+<a href="/services/" class="btn btn-primary"><span>Explore services</span><span class="arrow"></span></a>
+<a href="#contact" class="btn btn-ghost"><span>Get in touch</span><span class="arrow"></span></a>
         </div>
     </div>
     <div class="hero-foot">
         <div class="hero-scroll-cue"><span>Scroll</span><div class="hero-scroll-line"></div></div>
         <div class="hero-meta">
-            <strong>60+ automations shipped</strong><br>
-            <span>Founded 2024 &middot; Remote-first</span>
+<strong>Six interactive demos</strong><br>
+<span>Illustrative data only</span>
         </div>
     </div>
 </section>
@@ -815,7 +827,7 @@
 <!-- ═══ STACK MARQUEE ═══ -->
 <div class="stack">
     <div class="stack-inner" id="stack-track">
-        <span class="stack-label">— Stacks we deploy —</span>
+        <span class="stack-label">— Tools to consider —</span>
         <span class="stack-item">n8n</span><span class="stack-dot"></span>
         <span class="stack-item">Make.com</span><span class="stack-dot"></span>
         <span class="stack-item">Zapier</span><span class="stack-dot"></span>
@@ -829,7 +841,7 @@
         <span class="stack-item">Slack</span><span class="stack-dot"></span>
         <span class="stack-item">Stripe</span><span class="stack-dot"></span>
         <!-- duplicate for seamless loop -->
-        <span class="stack-label">— Stacks we deploy —</span>
+        <span class="stack-label">— Tools to consider —</span>
         <span class="stack-item">n8n</span><span class="stack-dot"></span>
         <span class="stack-item">Make.com</span><span class="stack-dot"></span>
         <span class="stack-item">Zapier</span><span class="stack-dot"></span>
@@ -851,13 +863,13 @@
         <div class="section-head reveal">
             <div class="eyebrow">What we build</div>
             <h2>Six core systems. <em>One operating layer</em>.</h2>
-            <p class="section-sub">Every engagement starts with a system audit and ends with production automations your team actually trusts. No shelfware. No demos that don't ship.</p>
+            <p class="section-sub">Explore how each part could work with your tools. The service demos use invented records and send nothing.</p>
         </div>
         <div class="cap-grid">
             <div class="cap-card reveal">
                 <div class="cap-num">01<span style="color:var(--text-mute)">— Workflow Automation</span></div>
                 <h3>Multi-step processes, wired across your stack</h3>
-                <p>n8n, Make, and Zapier orchestrations that handle the boring 80% — lead routing, billing sync, status updates, post-sale handoffs — with error handling that doesn't break at 2am.</p>
+                <p>Connect a form to your CRM, send the right person a task and flag a failed handoff for review.</p>
                 <div class="cap-stack">
                     <span class="cap-tag">n8n</span><span class="cap-tag">Make</span><span class="cap-tag">Zapier</span><span class="cap-tag">Webhooks</span>
                 </div>
@@ -865,15 +877,15 @@
             <div class="cap-card reveal">
                 <div class="cap-num">02<span style="color:var(--text-mute)">— Custom AI Agents</span></div>
                 <h3>Agents that read your data and ship work</h3>
-                <p>OpenAI and Anthropic agents wired to your CRM, docs, and tools. Not chatbots — operators. Triage, draft, classify, route, summarize. They do the job, you approve the output.</p>
+                <p>Try classifying a request, drafting a reply or summarizing a document. Decide what needs human approval.</p>
                 <div class="cap-stack">
                     <span class="cap-tag">OpenAI</span><span class="cap-tag">Anthropic</span><span class="cap-tag">LangChain</span><span class="cap-tag">RAG</span>
                 </div>
             </div>
             <div class="cap-card reveal">
                 <div class="cap-num">03<span style="color:var(--text-mute)">— CRM + Sales Stack</span></div>
-                <h3>Pipeline plumbing, no manual fixes</h3>
-                <p>GoHighLevel, HubSpot, Salesforce, Monday — wired to your lead sources, billing, and dispatch with audit trails. Every record reconciled. Every handoff logged.</p>
+                <h3>Follow an enquiry through your CRM</h3>
+                <p>Match enquiries to records, assign a next step and flag possible duplicates before updating your CRM.</p>
                 <div class="cap-stack">
                     <span class="cap-tag">GHL</span><span class="cap-tag">HubSpot</span><span class="cap-tag">Salesforce</span><span class="cap-tag">Monday</span>
                 </div>
@@ -881,7 +893,7 @@
             <div class="cap-card reveal">
                 <div class="cap-num">04<span style="color:var(--text-mute)">— Voice + SMS Systems</span></div>
                 <h3>After-hours coverage that books meetings</h3>
-                <p>Twilio + ElevenLabs voice agents and SMS funnels that qualify inbound, schedule discovery calls, and route emergencies — while your team sleeps.</p>
+                <p>Explore call handling, availability checks and the point where a person needs to step in.</p>
                 <div class="cap-stack">
                     <span class="cap-tag">Twilio</span><span class="cap-tag">ElevenLabs</span><span class="cap-tag">Vapi</span><span class="cap-tag">Retell</span>
                 </div>
@@ -889,15 +901,15 @@
             <div class="cap-card reveal">
                 <div class="cap-num">05<span style="color:var(--text-mute)">— Data + Dashboards</span></div>
                 <h3>One source of truth, exportable</h3>
-                <p>Airtable, Postgres, BigQuery — clean schemas, scheduled syncs, and reporting your CFO can audit. Numbers leadership trusts, not spreadsheet roulette.</p>
+                <p>Compare the records behind a report and make missing information visible.</p>
                 <div class="cap-stack">
                     <span class="cap-tag">Airtable</span><span class="cap-tag">Postgres</span><span class="cap-tag">BigQuery</span><span class="cap-tag">Metabase</span>
                 </div>
             </div>
             <div class="cap-card reveal">
                 <div class="cap-num">06<span style="color:var(--text-mute)">— Web + Booking</span></div>
-                <h3>Sites that convert, scheduling that closes</h3>
-                <p>Premium static sites with Cal.com / Calendly funnels. Fast to load, designed to convert, instrumented end-to-end so you see exactly where each lead came from.</p>
+                <h3>Websites and booking requests</h3>
+                <p>Pair the pages a visitor sees with a clear way to ask a question or request a call.</p>
                 <div class="cap-stack">
                     <span class="cap-tag">Static</span><span class="cap-tag">Cal.com</span><span class="cap-tag">Calendly</span><span class="cap-tag">Netlify</span>
                 </div>
@@ -911,42 +923,42 @@
     <div class="container">
         <div class="flow-stage">
             <div class="flow-copy reveal">
-                <div class="eyebrow">A typical engagement</div>
-                <h2>One workflow. <em>Six handoffs</em>. Zero touch.</h2>
-                <p>Here's what a single automation looks like in production: a lead lands, an AI agent enriches it, your CRM updates, your team gets notified, and a follow-up is scheduled — in under 90 seconds. Live, every minute, somewhere on our infrastructure right now.</p>
-                <div class="flow-metrics">
-                    <div class="flow-metric">
-                        <div class="v">180<small>h/mo</small></div>
-                        <div class="l">Avg client time recovered</div>
-                    </div>
-                    <div class="flow-metric">
-                        <div class="v">&lt;5<small>days</small></div>
-                        <div class="l">First flow in production</div>
-                    </div>
-                    <div class="flow-metric">
-                        <div class="v">99.4<small>%</small></div>
-                        <div class="l">Workflow success rate</div>
-                    </div>
-                    <div class="flow-metric">
-                        <div class="v">8<small>fig</small></div>
-                        <div class="l">Pipelines automated</div>
-                    </div>
-                </div>
+<div class="eyebrow">Illustrative workflow</div>
+<h2>One enquiry. <em>Six steps.</em></h2>
+                <p>An example of how a team could review a lead and plan the next step. This illustration uses no live customer records.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
             </div>
             <div class="flow-canvas">
-                <div class="flow-status"><span class="pulse"></span>Live</div>
+<div class="flow-status">Example</div>
                 <div class="flow-line fl-1" data-line="1"></div>
                 <div class="flow-line fl-2" data-line="2"></div>
                 <div class="flow-line fl-3" data-line="3"></div>
                 <div class="flow-line fl-4" data-line="4"></div>
                 <div class="flow-line fl-5" data-line="5"></div>
                 <div class="flow-line fl-6" data-line="6"></div>
-                <div class="flow-node fn-1" data-step="1"><span class="dot"></span>Webhook · New Lead</div>
-                <div class="flow-node fn-2" data-step="2"><span class="dot"></span>AI · Enrich + Score</div>
-                <div class="flow-node fn-3" data-step="3"><span class="dot"></span>CRM · Upsert Contact</div>
-                <div class="flow-node fn-4" data-step="4"><span class="dot"></span>Slack · Notify Owner</div>
-                <div class="flow-node fn-5" data-step="5"><span class="dot"></span>SMS · Send Sequence</div>
-                <div class="flow-node fn-6" data-step="6"><span class="dot"></span>Cal · Book Discovery</div>
+                <div class="flow-node fn-1" data-step="1"><span class="dot"></span>Enquiry received</div>
+                <div class="flow-node fn-2" data-step="2"><span class="dot"></span>Match contact</div>
+                <div class="flow-node fn-3" data-step="3"><span class="dot"></span>Check CRM</div>
+                <div class="flow-node fn-4" data-step="4"><span class="dot"></span>Assign owner</div>
+                <div class="flow-node fn-5" data-step="5"><span class="dot"></span>Review draft</div>
+                <div class="flow-node fn-6" data-step="6"><span class="dot"></span>Confirm next step</div>
             </div>
         </div>
     </div>
@@ -957,33 +969,33 @@
     <div class="container">
         <div class="section-head reveal">
             <div class="eyebrow">How we build</div>
-            <h2>Four phases. <em>No surprises</em>.</h2>
-            <p class="section-sub">Every engagement runs the same protocol — so you know exactly when you'll see value, what it'll cost, and what ships in each phase.</p>
+            <h2>Four steps to <em>test a workflow</em>.</h2>
+            <p class="section-sub">Agree on the scope, the tools and who makes each decision before work begins.</p>
         </div>
         <div class="process-grid">
             <div class="step reveal">
                 <div class="step-num">01</div>
                 <h3>Audit</h3>
-                <p>We map your current systems end-to-end, find the leaks, and score the highest-ROI plays. You leave with a written report whether we work together or not.</p>
-                <div class="step-when">Week 1—2</div>
+                <p>Trace one task from start to finish. Record the time, the handoffs and the points where work stalls.</p>
+
             </div>
             <div class="step reveal">
                 <div class="step-num">02</div>
                 <h3>Design</h3>
-                <p>Visual flowcharts of every workflow before code is written. You approve the architecture, the integrations, and the error-handling strategy.</p>
-                <div class="step-when">Week 2—3</div>
+                <p>Review the proposed workflow, required access and approval steps together.</p>
+
             </div>
             <div class="step reveal">
                 <div class="step-num">03</div>
                 <h3>Build</h3>
-                <p>Production-ready automations, fully documented, error-handled, and logged. We ship one flow at a time so you see compounding wins, not a big-bang launch.</p>
-                <div class="step-when">Week 3—8</div>
+                <p>Test with sample data, rehearse recovery and check that each step has a receipt.</p>
+
             </div>
             <div class="step reveal">
                 <div class="step-num">04</div>
                 <h3>Iterate</h3>
-                <p>Monthly tuning, new automations as the business grows, and a Slack channel where your team flags ideas. The system gets stronger every month.</p>
-                <div class="step-when">Ongoing</div>
+                <p>Compare the results with your starting point and decide what to change next.</p>
+
             </div>
         </div>
     </div>
@@ -994,52 +1006,58 @@
     <div class="atmos-bg"><video autoplay muted loop playsinline preload="none" data-lazysrc="atmos-systems.mp4"></video></div>
     <div class="atmos-overlay"></div>
     <div class="atmos-content">
-        <div class="eyebrow atmos-eyebrow">The compounding effect</div>
-        <h2>Every automation we ship pays for the next.<br><em>Compound the system. Compound the company.</em></h2>
+<div class="eyebrow atmos-eyebrow">A starting point</div>
+<h2>Pick one task.<br><em>See how it could work.</em></h2>
     </div>
 </section>
 
 <!-- ═══ RESULTS ═══ -->
-<section class="results" id="results">
-    <div class="container">
-        <div class="section-head reveal">
-            <div class="eyebrow">Results in production</div>
-            <h2>What clients keep <em>after we leave</em>.</h2>
-            <p class="section-sub">Three recent engagements. Numbers from live systems, not pitch decks.</p>
-        </div>
-        <div class="results-grid">
-            <div class="case reveal">
-                <div class="case-tag">Property Management</div>
-                <div class="case-metric">22<small>h/wk</small></div>
-                <div class="case-desc">14 manual handoffs between lease, dispatch, and accounting collapsed into a single automated pipeline.</div>
-                <div class="case-footer">8-week engagement · n8n + Airtable + GHL</div>
-            </div>
-            <div class="case reveal">
-                <div class="case-tag">B2B SaaS</div>
-                <div class="case-metric">2.1<small>×</small></div>
-                <div class="case-desc">AI-driven outbound enrichment + qualified meetings doubled in 8 weeks. CRM data quality went from 38% to 94%.</div>
-                <div class="case-footer">10-week engagement · Make + OpenAI + HubSpot</div>
-            </div>
-            <div class="case reveal">
-                <div class="case-tag">Construction Services</div>
-                <div class="case-metric">100<small>%</small></div>
-                <div class="case-desc">Every after-hours inbound now becomes a tracked, dispatched lead — voice agent + SMS routing replaced a missed-call problem.</div>
-                <div class="case-footer">6-week engagement · Twilio + ElevenLabs + Vapi</div>
-            </div>
-        </div>
-    </div>
-</section>
+<section class="results" id="results"><div class="container">
+<h2>Try a decision <em>before you commit.</em></h2>
+<p class="section-sub">Use a sample record to test the choices. Nothing is sent or booked.</p>
+<div class="examples"><a href="/services/ai-receptionist/#demo">Handle a missed call ↗</a>
+<a href="/services/crm-sales/#demo">Review an enquiry ↗</a>
+<a href="/services/ai-assurance/#demo">Check an AI result ↗</a></div>
+<details id="questions"><summary>How do I get started?</summary><p>Choose a demo, then <a href="/start/">prepare an email</a> about your workflow. We can discuss what fits your current tools.</p></details></div></section>
 
-<!-- ═══ TESTIMONIAL ═══ -->
-<section class="quote-section">
-    <div class="container reveal">
-        <div class="quote-mark">"</div>
-        <blockquote class="quote">They didn't just ship an automation — they shipped an operating system for the whole back office.</blockquote>
-        <div class="quote-by"><strong>Founder</strong> &middot; Multi-state Property Management Firm</div>
-    </div>
-</section>
 
-<!-- ═══ FOUNDER ═══ -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <section class="founder" id="founder" aria-labelledby="founder-title">
     <div class="founder-inner">
         <img src="nick-height.webp" srcset="nick-height-small.webp 560w, nick-height.webp 960w"
@@ -1049,7 +1067,7 @@
             <div class="eyebrow">Meet the founder</div>
             <h2 id="founder-title">Nick Height</h2>
             <p>Nick runs Height Consulting in Northern Virginia. He builds the websites people use and the systems that take over after they click.</p>
-            <p>On his site, you can try Freshfile, an open-source tool that flags an outdated report even when the export job says it succeeded.</p>
+
             <a class="founder-link" href="https://nickheight.com/">Explore Nick Height’s work
                 <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
                     <path d="M3 13 13 3M3 3h10v10"/>
@@ -1063,11 +1081,11 @@
 <section class="cta" id="contact">
     <div class="cta-mesh"></div>
     <div class="cta-inner reveal">
-        <div class="eyebrow" style="justify-content:center;">Discovery calls open</div>
+<div class="eyebrow" style="justify-content:center;">Contact Height</div>
         <h2>Tell us what's <em>manual</em>.<br>We'll show you what's <em>automatable</em>.</h2>
-        <p>A 30-minute discovery call. We audit one workflow, score the ROI, and you leave with a written plan — whether we end up building it or not.</p>
+        <p>Email Nick with the task that takes the most time. Include the tools you use and what you want to change. Please leave out customer records and credentials.</p>
         <div class="cta-ctas">
-            <a href="mailto:nick@heightconsultingfirm.com?subject=Discovery%20call" class="btn btn-primary"><span>Book a discovery call</span><span class="arrow"></span></a>
+            <a href="mailto:nick@heightconsultingfirm.com?subject=Discovery%20call" class="btn btn-primary"><span>Email about a discovery call</span><span class="arrow"></span></a>
             <a href="mailto:nick@heightconsultingfirm.com" class="btn btn-ghost"><span>nick@heightconsultingfirm.com</span></a>
         </div>
     </div>
@@ -1078,12 +1096,12 @@
     <div class="footer-grid">
         <div class="footer-col">
             <div class="footer-mark">Height <em>Consulting</em></div>
-            <p class="footer-desc">AI automation systems for high-velocity B2B teams. Founded 2024. Remote-first. Currently accepting Q2 engagements.</p>
+            <p class="footer-desc">Websites and business automation from Height Consulting in Northern Virginia.</p>
         </div>
         <div class="footer-col">
             <h4>Systems</h4>
             <ul>
-                <li><a href="#capabilities">Workflow Automation</a></li>
+<li><a href="/services/">All services</a></li><li><a href="#capabilities">Workflow Automation</a></li>
                 <li><a href="#capabilities">Custom AI Agents</a></li>
                 <li><a href="#capabilities">CRM + Sales Stack</a></li>
                 <li><a href="#capabilities">Voice + SMS</a></li>
@@ -1095,8 +1113,8 @@
             <h4>Studio</h4>
             <ul>
                 <li><a href="#process">Process</a></li>
-                <li><a href="#results">Results</a></li>
-                <li><a href="#systems">Live Systems</a></li>
+                <li><a href="#results">Examples</a></li>
+                <li><a href="#systems">Example workflow</a></li>
                 <li><a href="#founder">Founder</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -1105,7 +1123,7 @@
             <h4>Connect</h4>
             <ul>
                 <li><a href="mailto:nick@heightconsultingfirm.com">nick@heightconsultingfirm.com</a></li>
-                <li><a href="#contact">Book a call</a></li>
+                <li><a href="#contact">Email Nick</a></li>
             </ul>
         </div>
     </div>
@@ -1217,7 +1235,7 @@
           .to('.hero-foot', { opacity: 1, duration: 1.0 }, 1.0);
     }
     // Set hero-sub & hero-ctas initial state for the animation
-    gsap && gsap.set('.hero-sub, .hero-ctas', { y: 20 });
+    window.gsap && gsap.set('.hero-sub, .hero-ctas', { y: 20 });
 
     // ═══ REVEAL ON SCROLL ═══
     if ('IntersectionObserver' in window) {
