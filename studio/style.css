@@ -48,7 +48,12 @@ footer{padding-top:62px}footer .wrap{display:flex;align-items:center;justify-con
 .choices button{border-radius:0;background:white;border:none;text-align:left;display:flex;justify-content:space-between;gap:20px;width:100%;padding:15px 20px}.choices button:after{content:"\2197"}
 [data-result]{border-top:2px solid var(--red);padding-top:12px;margin-top:28px}[data-result] span,dd span{display:block;font-size:15px}
 dl{margin:20px 0}dl>div{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:20px;padding:14px 0}dt{font-weight:600}dd{margin:0}table{border-collapse:collapse;width:100%;table-layout:fixed}th,td{border-bottom:1px solid var(--line);text-align:left;vertical-align:top;padding:14px 8px}
-.spec h2{margin-bottom:38px}.spec details{margin-left:24%}.spec details>div{padding-bottom:22px}.spec h3{margin-top:20px}.next{justify-content:space-between;gap:15px;padding-bottom:36px}.next .label{margin:0}
+.spec h2{margin-bottom:38px}.spec details{margin-left:24%}.spec details>div{padding-bottom:22px}.spec h3{margin-top:20px}
+.spec #scope ul{padding-left:1.2em;margin:12px 0 20px}
+.spec #scope li+li{margin-top:8px}
+.spec #scope ul:has(>li>svg){list-style:none;padding-left:0}
+.spec #scope li:has(>svg){display:flex;align-items:flex-start;gap:10px}
+.spec #scope li>svg{width:18px;height:18px;flex:none;margin-top:.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.next{justify-content:space-between;gap:15px;padding-bottom:36px}.next .label{margin:0}
 .start{min-height:80svh;padding-bottom:100px}.small{font-size:16px!important;margin:24px 0 10px!important}.start .macro video{aspect-ratio:1/1.12}
 @media(hover:hover){nav a:hover,.back:hover,.under:hover,.textlink:hover,summary:hover{color:#a83110}#systems summary:hover,#systems a:hover,footer a:hover{color:#ff9079}.cta:hover,.top:hover{color:white;background:#a82a0b}.textlink:hover span,.cta:hover span,.top:hover span,.rows a:hover b{transform:translate(3px,-3px)}.rows a:hover strong{color:#b6300e}.filters button:hover,.choices button:hover,.picks button:hover{box-shadow:inset 0 0 0 2px var(--ink)}}
 @media(max-width:1000px){.logo picture{width:173px}header{height:82px}.wrap{width:90%}.logo{font-size:19px}header nav{gap:17px}header nav a{font-size:15px}.top{gap:12px;padding:0 15px}.hero{min-height:590px}.copy p{max-width:33ch}.actions{gap:8px 18px}.rows a{grid-template-columns:6% 48% 1fr 5%}.pair span{float:none;display:block}.spec details{margin:0}}
@@ -71,6 +76,15 @@ h2,.service h1,.start h1,.end h2{font-size:clamp(38px,10.5vw,67px)}.block,.story
 footer .fine a{display:inline-flex;align-items:center;min-height:46px}
 @media(hover:none){.rows a{min-height:68px}}
 
+
+.hcf-contact{display:grid;justify-items:start}
+.hcf-call{display:inline-flex;align-items:center;min-height:46px;font-size:16px;font-weight:600;letter-spacing:-.02em;white-space:nowrap;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+main .hcf-call:hover{color:#a83110}
+.hcf-service-contact{display:flex;align-items:center;flex-wrap:wrap;gap:0 24px;margin-bottom:24px}
+.hcf-service-contact .back{margin:0}
+
 .hero .legend b{font-weight:700}.hero .legend{gap:10px}.hero .legend span{border-right:1px solid;padding-right:10px}
 @media(max-width:370px){.hero .legend{font-size:10px}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[data-demo] dt{overflow-wrap:normal}
+details[open]>summary:focus-visible{outline-offset:0}
